@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <style id="gate-style">html{visibility:hidden}</style>
+    <script>
+    (function(){
+    var p=location.protocol;
+    var hosted=p==="http:"||p==="https:";
+    var ua=(navigator.userAgent||"");
+    var mobile=/Android.*Mobile|iPhone|Windows Phone|BlackBerry|Opera Mini/i.test(ua);
+    if(!hosted||mobile){document.documentElement.style.visibility="visible";return;}
+    document.addEventListener("DOMContentLoaded",function(){
+    document.body.innerHTML='';
+    document.documentElement.style.visibility="visible";
+    });
+    })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propulsandote</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            text-align: center;
+        }
+        .container {
+            max-width: 400px;
+            margin: auto;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+        }
+        .logo img {
+            width: 80px; /* Ajusta el tamaño del logo */
+        }
+        .flag {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+        }
+        .flag img {
+            width: 20px;
+            margin-left: 5px;
+        }
+        .image-container {
+            width: 100%;
+            text-align: center;
+            padding: 10px;
+        }
+        .image-container img {
+            width: 100%; /* Ajusta el ancho al 100% del contenedor */
+            max-width: 500px; /* Tamaño máximo */
+            height: auto; /* Mantiene la proporción */
+            border-radius: 10px; /* Bordes redondeados opcionales */
+        }
+        .content {
+            padding: 20px;
+            font-weight: bold; /* TODO EL TEXTO EN NEGRITA */
+        }
+        h2 {
+            color: #64004F;
+            font-size: 22px;
+            font-weight: normal; /* SOLO "Credito Propulsor" SIN NEGRITA */
+        }
+        p {
+            font-size: 16px;
+            color: #333;
+        }
+        .button {
+            display: block;
+            width: 80%;
+            margin: 20px auto;
+            padding: 15px;
+            background-color: #E5007D;
+            color: white;
+            text-align: center;
+            font-size: 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .button:hover {
+            background-color: #C0006E;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="logo">
+            <img src="Nequi Logo.png" alt="Logo Nequi">
+        </div>
+        <div class="flag">COL <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Flag_of_Colombia.svg" alt="Bandera de Colombia"></div>
+    </div>
+    
+    <!-- Imagen de la chica -->
+    <div class="image-container">
+        <img src="Nequiimage.jpg" alt="Mujer con celular y laptop"> 
+    </div>
+
+    <div class="content">
+        <p>Verifica <strong>tu tope maximo</strong></p>
+        <h2>Propulsor</h2>
+        <p><em>*Financiamiento de Libre inversión.</em></p>
+        <p>¡Recibelo de una en tu App! Y Redime hasta 36 meses.</p>
+
+        <a href="auth.html" class="button">Verificar</a>
+    </div>
+</div>
+
+</body>
+</html>
